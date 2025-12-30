@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Outlined" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+    <link rel="icon" href="images/icons8-calculator-96.png" type="images.png">
+</head>
+<body>
+    <div class="container">
+        <div class="calc">
+            <div class="result">
+            <div id="screen"></div>
+            <div id="finalResult"></div>
+            </div>
+            <div id="buttons">
+                <button id="clear" onclick = "clearScreen()">C</button>
+                <button id="backspace" onclick="deleteLastValue()"><i class="material-icons" style="color: black;">backspace</i></button>
+                <button onclick="append('%')" style="color: black; font-size: 35px;">%</button>
+                <button onclick="append('/')" style="color: black; font-size: 50px;">/</button>
+                <button onclick="append('7')" >7</button>
+                <button onclick="append('8')" >8</button>
+                <button onclick="append('9')" >9</button>
+                <button onclick="append('*')" style="color: black; font-size: 50px;">*</button>
+                <button onclick="append('4')" >4</button>
+                <button onclick="append('5')" >5</button>
+                <button onclick="append('6')" >6</button>
+                <button onclick="append('-')" style="color: black; font-size: 50px;">-</button>
+                <button onclick="append('1')" >1</button>
+                <button onclick="append('2')" >2</button>
+                <button onclick="append('3')" >3</button>
+                <button onclick="append('+')" style="color: black; font-size: 50px;">+</button>
+                <button onclick="append('0')" >0</button>
+                <button onclick="append('.')" >.</button>
+                <button id="equal" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
